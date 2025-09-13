@@ -1,0 +1,8 @@
+python-dotenv==1.0.0
+flask==3.0.2
+#openai==0.28 #1.35.15
+openai>=1.0.0
+requests==2.31.0
+streamlit==1.33.0
+beautifulsoup4==4.12.3
+uuid==1.30

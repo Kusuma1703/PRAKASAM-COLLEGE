@@ -1,0 +1,77 @@
+
+Implemented Components:
+
+Utility Functions (utils.py):
+
+search_articles(): Searches for articles related to a query using Serper API
+fetch_article_content(): Fetches and extracts relevant content from web pages using BeautifulSoup
+concatenate_content(): Formats and combines content from multiple articles
+generate_answer(): Uses OpenAI's API to generate responses with conversational context
+
+
+Flask Backend (flask_app/app.py):
+
+Handles incoming queries from the Streamlit frontend
+Manages the search, content retrieval, and response generation process
+Maintains session-based conversation history for continuity
+Returns generated answers to the frontend
+
+
+Streamlit Frontend (streamlit_app/app.py):
+
+Provides a user-friendly interface for entering queries
+Displays conversation history with styled formatting
+Manages session IDs for conversation continuity
+Allows users to start new conversations
+
+
+Environment Configuration:
+
+Created a .env.template file for API key configuration
+Added appropriate environment variable handling
+
+
+Conversational Memory:
+
+Implemented session-based conversation tracking
+Added conversation history to LLM context for follow-up questions
+Limited context window to optimize token usage
+Added UI elements for conversation management
+
+
+
+How to Run the Project:
+
+Set up the environment:
+bashpython -m venv env
+source env/bin/activate  # On Windows: env\Scripts\activate
+pip install -r requirements.txt
+
+Configure API keys:
+
+Copy .env.template to .env
+Add your Serper API key and OpenAI API key
+
+
+Run the backend:
+bashpython flask_app/app.py
+
+Run the frontend (in a separate terminal):
+bashstreamlit run streamlit_app/app.py
+
+Access the application:
+
+Open your browser and go to http://localhost:8501
+
+
+
+Key Features:
+
+Web search and content scraping
+Contextual answer generation with conversational memory
+Session management for multiple users
+Clean and intuitive user interface
+Comprehensive error handling
+Detailed documentation
+
+The system enhances the standard RAG architecture by adding conversational capabilities, making it possible for users to ask follow-up questions without losing context. This creates a more natural and helpful interaction experience.
